@@ -25,6 +25,7 @@
 ## Commit Conventions
 - commit은 되도록이면 기능 단위로 세분화하여 짧게 사용하고, PULL REQUEST + MERGE 시킨다.
 - pull request 는 가능한 '2명' 이상의 review 후 merge 가 가능하다. 이때는 review 후 브랜치를 삭제한다.
+- 그러나 부득이 바쁜 경우, 혹은 해당 구현 사항이 당장 필요하여 부득이 origin 브랜치에 merge가 되어야 하는 경우 강제 merge 후 `브랜치를 삭제하지 않는다.` 이후 review 시간에 이 내용에 대해 반드시 review 후 해당 branch 를 삭제한다.
 - commit의 타입 (see [git commit msg](http://karma-runner.github.io/6.3/dev/git-commit-msg.html))
   - WIP: working in process 아직 작업중인 내용
   - FEAT: 기능을 추가 또는 수정
