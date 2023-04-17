@@ -8,7 +8,7 @@
 ## Work Flow
 
 1. 이슈 생성
-2. 이슈 develop branch 에서 분기하여 브랜치로 생성
+2. 이슈 브랜치로 생성
 3. 코드 작업
 4. PULL REQUSET
 5. CODE REVIEW 및 확인했다는 코멘트달기
@@ -28,7 +28,6 @@
 
 ## Branch Convention
 - master(main): 배포된 가장 최신 브랜치입니다.
-- develop: master에 issue브랜치가 머지되기 전에 거쳐가는 브랜치로, issue 브랜치에서 작업한 결과물이 develop 브랜치로 머지됩니다.
 - {issue 번호}-{issue title} : 작업이 이뤄지는 이슈의 브런치 (깃허브에서 자동생성해주는 이름 사용)
 
 ## commit 예시
