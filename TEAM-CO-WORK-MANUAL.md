@@ -56,5 +56,6 @@
 - 책 제목에 대한 유효성 테스트 추가
 
 ### 이슈 관리 예시
-[예시 1](https://github.com/webservVer2-0/webServ/issues/57)
-[예시 2](https://github.com/webservVer2-0/webServ/issues/125)
+[기본적인 이슈 작성](https://github.com/webservVer2-0/webServ/issues/159)
+[로직 변경 이슈 작성 예시](https://github.com/webservVer2-0/webServ/issues/125)
+[팀원들 의견 구하기 예시](https://github.com/webservVer2-0/webServ/issues/157)
