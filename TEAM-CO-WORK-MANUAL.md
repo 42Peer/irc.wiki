@@ -27,7 +27,7 @@
   - STYLE: 코드 스타일 변경 (prettier, npm run lint 등)
   - REFACT: 코드를 리팩토링, 기능은 같고 코드가 변경
   - TEST: 테스트 코드를 추가 또는 수정
-  - CHORE : 오타 수정
+  - CHORE : 오타 수정 등 의미 없는 변경사항
 
 ## Branch Convention
 - master(main): 배포된 가장 최신 브랜치입니다.
