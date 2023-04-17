@@ -28,6 +28,7 @@
 
 ## Branch Convention
 - master(main): 배포된 가장 최신 브랜치입니다.
+- develop : 이슈 브랜치들이 병합되는 작업물들이 모이는 브랜치입니다. 주기적으로 master 브랜치에 병합됩니다.
 - {issue 번호}-{issue title} : 작업이 이뤄지는 이슈의 브런치 (깃허브에서 자동생성해주는 이름 사용)
 
 ## commit 예시
