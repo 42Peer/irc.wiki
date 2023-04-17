@@ -54,3 +54,7 @@
 
 [TEST] bookController 테스트 코드 추가 
 - 책 제목에 대한 유효성 테스트 추가
+
+### 이슈 관리 예시
+[예시 1](https://github.com/webservVer2-0/webServ/issues/57)
+[예시 2](https://github.com/webservVer2-0/webServ/issues/125)
