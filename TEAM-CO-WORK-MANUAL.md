@@ -20,13 +20,14 @@
 ## Commit Conventions
 - commit은 되도록이면 기능 단위로 세분화하여 짧게 사용하고, PULL REQUEST + MERGE 시킨다.
 - pull request 는 가능한 '2명' 이상의 review 후 merge 가 가능하다. 이때는 review 후 브랜치를 삭제한다.
-- commit의 타입
+- commit의 타입 (see [git commit msg](http://karma-runner.github.io/6.3/dev/git-commit-msg.html))
   - WIP: working in process 아직 작업중인 내용
   - FEAT: 기능을 추가 또는 수정
   - FIX: 버그를 해결
   - STYLE: 코드 스타일 변경 (prettier, npm run lint 등)
   - REFACT: 코드를 리팩토링, 기능은 같고 코드가 변경
   - TEST: 테스트 코드를 추가 또는 수정
+  - CHORE : 오타 수정
 
 ## Branch Convention
 - master(main): 배포된 가장 최신 브랜치입니다.
