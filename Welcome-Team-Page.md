@@ -1,1 +1,1 @@
-Please see Co-Work manual!! on the side ->
+Please see TEAM CO-WORK manual!! on the side ->
