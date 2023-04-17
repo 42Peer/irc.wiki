@@ -1,1 +1,0 @@
-Please see TEAM CO-WORK manual!! on the side ->
