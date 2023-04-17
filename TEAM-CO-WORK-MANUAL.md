@@ -21,6 +21,9 @@
 - 브랜치로 지금 현재 어느 부분이 작업중인지 한번에 파악할 수 있습니다. 이슈로 모든 작업에 체킹되어 있어, 문제상황들을 한번에 파악 가능하며, 어떤 작업들이 누가 얼마만큼 진행중이고, 어떤 작업들이 해결해야하는지 쉽게 알 수 있습니다.
 <img width="733" alt="Screenshot 2023-04-17 at 5 21 03 PM" src="https://user-images.githubusercontent.com/87654307/232427379-f9ff7969-57e6-4e0f-bbb3-8b85bec90060.png">
 
+- 현재까지 해결된 이슈들을 closed 탭에서 확인할 수 있고, 관련된 브랜치 PULL REQUEST 내역을 보고 변경사항을 팔로우업 할 수 있습니다.
+<img width="965" alt="Screenshot 2023-04-17 at 6 02 17 PM" src="https://user-images.githubusercontent.com/87654307/232437956-ef40e277-fa5b-4e8c-a865-2cfc68c692bc.png">
+
 - 또한, 병합 승인전 팀원의 코드리뷰단계를 강제함으로써 무분별한 병합을 막을 수 있습니다. 무분별한 병합은 팀의 코드에 수정된 부분이 또 추가/수정/삭제 등의 코드 트래킹 비용을 크게 만듭니다!
 
 ## Commit Conventions
