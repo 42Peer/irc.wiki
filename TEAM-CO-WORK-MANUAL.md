@@ -8,7 +8,7 @@
 ## Work Flow
 
 1. 이슈 생성
-2. 이슈 develop 에서 브랜치로 분기
+2. 이슈 development 에서 브랜치로 분기
 3. 코드 작업
 4. PULL REQUSET
 5. CODE REVIEW 및 확인했다는 코멘트달기
