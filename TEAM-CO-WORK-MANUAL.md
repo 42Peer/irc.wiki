@@ -8,7 +8,7 @@
 ## Work Flow
 
 1. 이슈 생성
-2. 이슈 development 에서 브랜치로 분기
+2. 이슈 develop branch 에서 분기하여 브랜치로 생성
 3. 코드 작업
 4. PULL REQUSET
 5. CODE REVIEW 및 확인했다는 코멘트달기
@@ -26,3 +26,18 @@
   - REFACT: 코드를 리팩토링, 기능은 같고 코드가 변경
   - TEST: 테스트 코드를 추가 또는 수정
 
+## Branch Convention
+- master(main): 배포된 가장 최신 브랜치입니다.
+- develop: master에 issue브랜치가 머지되기 전에 거쳐가는 브랜치로, issue 브랜치에서 작업한 결과물이 develop 브랜치로 머지됩니다.
+- {issue 번호}-{issue title} : 작업이 이뤄지는 이슈의 브런치 (깃허브에서 자동생성해주는 이름 사용)
+
+## commit 예시
+FIX: 모델 validation 오류 수정
+- Book title 제목 default 값 추가
+- User intra 최소 길이 0으로 변경
+
+FEAT: 로그인 기능 추가
+- auth/ api 추가
+
+TEST: bookController 테스트 코드 추가 
+- 책 제목에 대한 유효성 테스트 추가
