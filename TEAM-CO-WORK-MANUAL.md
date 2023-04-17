@@ -34,12 +34,12 @@
 - {issue 번호}-{issue title} : 작업이 이뤄지는 이슈의 브런치 (깃허브에서 자동생성해주는 이름 사용)
 
 ## commit 예시
-[FIX] : 모델 validation 오류 수정
+[FIX] 모델 validation 오류 수정
 - Book title 제목 default 값 추가
 - User intra 최소 길이 0으로 변경
 
-[FEAT] : 로그인 기능 추가
+[FEAT] 로그인 기능 추가
 - auth/ api 추가
 
-[TEST] : bookController 테스트 코드 추가 
+[TEST] bookController 테스트 코드 추가 
 - 책 제목에 대한 유효성 테스트 추가
